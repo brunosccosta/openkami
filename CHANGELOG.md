@@ -9,6 +9,28 @@ Changes that players, builders or contributors notice. The format follows
 - Some textures showed as coloured noise on graphics drivers that are strict about where a texture's data starts in
   memory.
 
+## 1.2.1 - 2026-12-29
+
+### Fixed
+- Amaterasu's body no longer shakes when she runs downhill.
+- A damaged movie file whose header promises a larger picture than the movie has could make the game read past the picture.
+  Such pictures are now left out.
+- `trophies.txt` is now replaced in one step, as saved games are. A crash or power cut at that moment cannot lose the list.
+- The trophy for all other trophies now comes right after the 50th, as in the original, not at the next start of the game.
+- Saved games: a path that is too long is refused. Before, it was cut off and could name another file.
+- At 60 Hz, many animals waited, turned, ran and slowed down at the wrong speed, often twice as fast. They now behave as at
+  30 Hz.
+- At 60 Hz, the short time in which something that was just hit cannot be hit again was only half as long for many enemies
+  and things. It is now as long as at 30 Hz.
+- At 60 Hz, ordinary enemies waited too short, turned and moved too fast in many situations, and some of their effects appeared
+  twice as often. They now behave as at 30 Hz. The bosses are not part of this change.
+- At 60 Hz, some things in the world, floor switches, characters and cameras moved or ran out of time twice as fast. They now
+  take as long as at 30 Hz.
+- When night fell or day broke while the slow motion after a won battle was still on, the whole scene ran in slow motion.
+  Slow motion now ends when the battle closes or such a scene begins.
+- One kind of animal checked the wrong value to see whether its animation had ended. It now waits for the end, as in the
+  original.
+
 ## 1.2.0 - 2026-12-28
 
 ### Added
